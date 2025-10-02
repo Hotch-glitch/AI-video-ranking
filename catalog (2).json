@@ -1,0 +1,502 @@
+[
+  {
+    "category": "bat",
+    "model": "Kling21Master",
+    "src": "Dist480/bat/Kling21Master/Kling21Master_008_320.mp4"
+  },
+  {
+    "category": "bat",
+    "model": "Kling25Turbo",
+    "src": "Dist480/bat/Kling25Turbo/Kling25Turbo_008_320.mp4"
+  },
+  {
+    "category": "bat",
+    "model": "LumaRay3Draft",
+    "src": "Dist480/bat/LumaRay3Draft/LumaRay3_008_320.mp4"
+  },
+  {
+    "category": "bat",
+    "model": "Manus",
+    "src": "Dist480/bat/Manus/Manus_008_320.mp4"
+  },
+  {
+    "category": "bat",
+    "model": "Midjourney",
+    "src": "Dist480/bat/Midjourney/Midjourney_008_320.mp4"
+  },
+  {
+    "category": "bat",
+    "model": "RunwayGen4",
+    "src": "Dist480/bat/RunwayGen4/RunwayGen4_008_320.mp4"
+  },
+  {
+    "category": "bat",
+    "model": "Sora",
+    "src": "Dist480/bat/Sora/Sora_008_320.mp4"
+  },
+  {
+    "category": "bat",
+    "model": "Veo3",
+    "src": "Dist480/bat/Veo3/Veo3_008_320.mp4"
+  },
+  {
+    "category": "bat",
+    "model": "Veo3fast",
+    "src": "Dist480/bat/Veo3fast/Veo3fast_008_320.mp4"
+  },
+  {
+    "category": "bat",
+    "model": "ViduQ2",
+    "src": "Dist480/bat/ViduQ2/ViduQ2_008_320.mp4"
+  },
+  {
+    "category": "chimpanzee",
+    "model": "Kling21Master",
+    "src": "Dist480/chimpanzee/Kling21Master/Kling21Master_004_320.mp4"
+  },
+  {
+    "category": "chimpanzee",
+    "model": "Kling25Turbo",
+    "src": "Dist480/chimpanzee/Kling25Turbo/Kling25Turbo_004_320.mp4"
+  },
+  {
+    "category": "chimpanzee",
+    "model": "LumaRay3Draft",
+    "src": "Dist480/chimpanzee/LumaRay3Draft/LumaRay3_004_320.mp4"
+  },
+  {
+    "category": "chimpanzee",
+    "model": "Manus",
+    "src": "Dist480/chimpanzee/Manus/Manus_004_320.mp4"
+  },
+  {
+    "category": "chimpanzee",
+    "model": "Midjourney",
+    "src": "Dist480/chimpanzee/Midjourney/Midjourney_004_320.mp4"
+  },
+  {
+    "category": "chimpanzee",
+    "model": "RunwayGen4",
+    "src": "Dist480/chimpanzee/RunwayGen4/RunwayGen4_004_320.mp4"
+  },
+  {
+    "category": "chimpanzee",
+    "model": "Sora",
+    "src": "Dist480/chimpanzee/Sora/Sora_004_320.mp4"
+  },
+  {
+    "category": "chimpanzee",
+    "model": "Veo3",
+    "src": "Dist480/chimpanzee/Veo3/Veo3_004_320.mp4"
+  },
+  {
+    "category": "chimpanzee",
+    "model": "Veo3fast",
+    "src": "Dist480/chimpanzee/Veo3fast/Veo3fast_004_320.mp4"
+  },
+  {
+    "category": "chimpanzee",
+    "model": "ViduQ2",
+    "src": "Dist480/chimpanzee/ViduQ2/ViduQ2_004_320.mp4"
+  },
+  {
+    "category": "dog",
+    "model": "Kling21Master",
+    "src": "Dist480/dog/Kling21Master/Kling21Master_002_320.mp4"
+  },
+  {
+    "category": "dog",
+    "model": "Kling25Turbo",
+    "src": "Dist480/dog/Kling25Turbo/Kling25Turbo_002_320.mp4"
+  },
+  {
+    "category": "dog",
+    "model": "LumaRay3Draft",
+    "src": "Dist480/dog/LumaRay3Draft/LumaRay3_002_320.mp4"
+  },
+  {
+    "category": "dog",
+    "model": "Manus",
+    "src": "Dist480/dog/Manus/Manus_002_320.mp4"
+  },
+  {
+    "category": "dog",
+    "model": "Midjourney",
+    "src": "Dist480/dog/Midjourney/Midjourney_002_320.mp4"
+  },
+  {
+    "category": "dog",
+    "model": "RunwayGen4",
+    "src": "Dist480/dog/RunwayGen4/RunwayGen4_002_320.mp4"
+  },
+  {
+    "category": "dog",
+    "model": "Sora",
+    "src": "Dist480/dog/Sora/Sora_002_320.mp4"
+  },
+  {
+    "category": "dog",
+    "model": "Veo3",
+    "src": "Dist480/dog/Veo3/Veo3_002_320.mp4"
+  },
+  {
+    "category": "dog",
+    "model": "Veo3fast",
+    "src": "Dist480/dog/Veo3fast/Veo3fast_002_320.mp4"
+  },
+  {
+    "category": "dog",
+    "model": "ViduQ2",
+    "src": "Dist480/dog/ViduQ2/ViduQ2_002_320.mp4"
+  },
+  {
+    "category": "dragon",
+    "model": "Kling21Master",
+    "src": "Dist480/dragon/Kling21Master/Kling21Master_009_320.mp4"
+  },
+  {
+    "category": "dragon",
+    "model": "Kling25Turbo",
+    "src": "Dist480/dragon/Kling25Turbo/Kling25Turbo_009_320.mp4"
+  },
+  {
+    "category": "dragon",
+    "model": "LumaRay3Draft",
+    "src": "Dist480/dragon/LumaRay3Draft/LumaRay3_009_320.mp4"
+  },
+  {
+    "category": "dragon",
+    "model": "Manus",
+    "src": "Dist480/dragon/Manus/Manus_009_320.mp4"
+  },
+  {
+    "category": "dragon",
+    "model": "Midjourney",
+    "src": "Dist480/dragon/Midjourney/Midjourney_009_320.mp4"
+  },
+  {
+    "category": "dragon",
+    "model": "RunwayGen4",
+    "src": "Dist480/dragon/RunwayGen4/RunwayGen4_009_320.mp4"
+  },
+  {
+    "category": "dragon",
+    "model": "Sora",
+    "src": "Dist480/dragon/Sora/Sora_009_320.mp4"
+  },
+  {
+    "category": "dragon",
+    "model": "Veo3",
+    "src": "Dist480/dragon/Veo3/Veo3_009_320.mp4"
+  },
+  {
+    "category": "dragon",
+    "model": "Veo3fast",
+    "src": "Dist480/dragon/Veo3fast/Veo3fast_009_320.mp4"
+  },
+  {
+    "category": "dragon",
+    "model": "ViduQ2",
+    "src": "Dist480/dragon/ViduQ2/ViduQ2_009_320.mp4"
+  },
+  {
+    "category": "eagle",
+    "model": "Kling21Master",
+    "src": "Dist480/eagle/Kling21Master/Kling21Master_007_320.mp4"
+  },
+  {
+    "category": "eagle",
+    "model": "Kling25Turbo",
+    "src": "Dist480/eagle/Kling25Turbo/Kling25Turbo_007_320.mp4"
+  },
+  {
+    "category": "eagle",
+    "model": "LumaRay3Draft",
+    "src": "Dist480/eagle/LumaRay3Draft/LumaRay3_007_320.mp4"
+  },
+  {
+    "category": "eagle",
+    "model": "Manus",
+    "src": "Dist480/eagle/Manus/Manus_007_320.mp4"
+  },
+  {
+    "category": "eagle",
+    "model": "Midjourney",
+    "src": "Dist480/eagle/Midjourney/Midjourney_007_320.mp4"
+  },
+  {
+    "category": "eagle",
+    "model": "RunwayGen4",
+    "src": "Dist480/eagle/RunwayGen4/RunwayGen4_007_320.mp4"
+  },
+  {
+    "category": "eagle",
+    "model": "Sora",
+    "src": "Dist480/eagle/Sora/Sora_007_320.mp4"
+  },
+  {
+    "category": "eagle",
+    "model": "Veo3",
+    "src": "Dist480/eagle/Veo3/Veo3_007_320.mp4"
+  },
+  {
+    "category": "eagle",
+    "model": "Veo3fast",
+    "src": "Dist480/eagle/Veo3fast/Veo3fast_007_320.mp4"
+  },
+  {
+    "category": "eagle",
+    "model": "ViduQ2",
+    "src": "Dist480/eagle/ViduQ2/ViduQ2_007_320.mp4"
+  },
+  {
+    "category": "griffin",
+    "model": "Kling21Master",
+    "src": "Dist480/griffin/Kling21Master/Kling21Master_011_320.mp4"
+  },
+  {
+    "category": "griffin",
+    "model": "Kling25Turbo",
+    "src": "Dist480/griffin/Kling25Turbo/Kling25Turbo_011_320.mp4"
+  },
+  {
+    "category": "griffin",
+    "model": "LumaRay3Draft",
+    "src": "Dist480/griffin/LumaRay3Draft/LumaRay3_011_320.mp4"
+  },
+  {
+    "category": "griffin",
+    "model": "Manus",
+    "src": "Dist480/griffin/Manus/Manus_011_320.mp4"
+  },
+  {
+    "category": "griffin",
+    "model": "Midjourney",
+    "src": "Dist480/griffin/Midjourney/Midjourney_011_320.mp4"
+  },
+  {
+    "category": "griffin",
+    "model": "RunwayGen4",
+    "src": "Dist480/griffin/RunwayGen4/RunwayGen4_011_320.mp4"
+  },
+  {
+    "category": "griffin",
+    "model": "Sora",
+    "src": "Dist480/griffin/Sora/Sora_011_320.mp4"
+  },
+  {
+    "category": "griffin",
+    "model": "Veo3",
+    "src": "Dist480/griffin/Veo3/Veo3_011_320.mp4"
+  },
+  {
+    "category": "griffin",
+    "model": "Veo3fast",
+    "src": "Dist480/griffin/Veo3fast/Veo3fast_011_320.mp4"
+  },
+  {
+    "category": "griffin",
+    "model": "ViduQ2",
+    "src": "Dist480/griffin/ViduQ2/ViduQ2_011_320.mp4"
+  },
+  {
+    "category": "horse",
+    "model": "Kling21Master",
+    "src": "Dist480/horse/Kling21Master/Kling21Master_003_320.mp4"
+  },
+  {
+    "category": "horse",
+    "model": "Kling25Turbo",
+    "src": "Dist480/horse/Kling25Turbo/Kling25Turbo_003_320.mp4"
+  },
+  {
+    "category": "horse",
+    "model": "LumaRay3Draft",
+    "src": "Dist480/horse/LumaRay3Draft/LumaRay3_003_320.mp4"
+  },
+  {
+    "category": "horse",
+    "model": "Manus",
+    "src": "Dist480/horse/Manus/Manus_003_320.mp4"
+  },
+  {
+    "category": "horse",
+    "model": "Midjourney",
+    "src": "Dist480/horse/Midjourney/Midjourney_003_320.mp4"
+  },
+  {
+    "category": "horse",
+    "model": "RunwayGen4",
+    "src": "Dist480/horse/RunwayGen4/RunwayGen4_003_320.mp4"
+  },
+  {
+    "category": "horse",
+    "model": "Sora",
+    "src": "Dist480/horse/Sora/Sora_003_320.mp4"
+  },
+  {
+    "category": "horse",
+    "model": "Veo3",
+    "src": "Dist480/horse/Veo3/Veo3_003_320.mp4"
+  },
+  {
+    "category": "horse",
+    "model": "Veo3fast",
+    "src": "Dist480/horse/Veo3fast/Veo3fast_003_320.mp4"
+  },
+  {
+    "category": "horse",
+    "model": "ViduQ2",
+    "src": "Dist480/horse/ViduQ2/ViduQ2_003_320.mp4"
+  },
+  {
+    "category": "human",
+    "model": "Kling21Master",
+    "src": "Dist480/human/Kling21Master/Kling21Master_001_320.mp4"
+  },
+  {
+    "category": "human",
+    "model": "Kling25Turbo",
+    "src": "Dist480/human/Kling25Turbo/Kling25Turbo_001_320.mp4"
+  },
+  {
+    "category": "human",
+    "model": "LumaRay3Draft",
+    "src": "Dist480/human/LumaRay3Draft/LumaRay3_001_320.mp4"
+  },
+  {
+    "category": "human",
+    "model": "Manus",
+    "src": "Dist480/human/Manus/Manus_001_320.mp4"
+  },
+  {
+    "category": "human",
+    "model": "Midjourney",
+    "src": "Dist480/human/Midjourney/Midjourney_001_320.mp4"
+  },
+  {
+    "category": "human",
+    "model": "RunwayGen4",
+    "src": "Dist480/human/RunwayGen4/RunwayGen4_001_320.mp4"
+  },
+  {
+    "category": "human",
+    "model": "Sora",
+    "src": "Dist480/human/Sora/Sora_001_320.mp4"
+  },
+  {
+    "category": "human",
+    "model": "Veo3",
+    "src": "Dist480/human/Veo3/Veo3_001_320.mp4"
+  },
+  {
+    "category": "human",
+    "model": "Veo3fast",
+    "src": "Dist480/human/Veo3fast/Veo3fast_001_320.mp4"
+  },
+  {
+    "category": "human",
+    "model": "ViduQ2",
+    "src": "Dist480/human/ViduQ2/ViduQ2_001_320.mp4"
+  },
+  {
+    "category": "parrot",
+    "model": "Kling21Master",
+    "src": "Dist480/parrot/Kling21Master/Kling21Master_006_320.mp4"
+  },
+  {
+    "category": "parrot",
+    "model": "Kling25Turbo",
+    "src": "Dist480/parrot/Kling25Turbo/Kling25Turbo_006_320.mp4"
+  },
+  {
+    "category": "parrot",
+    "model": "LumaRay3Draft",
+    "src": "Dist480/parrot/LumaRay3Draft/LumaRay3_006_320.mp4"
+  },
+  {
+    "category": "parrot",
+    "model": "Manus",
+    "src": "Dist480/parrot/Manus/Manus_006_320.mp4"
+  },
+  {
+    "category": "parrot",
+    "model": "Midjourney",
+    "src": "Dist480/parrot/Midjourney/Midjourney_006_320.mp4"
+  },
+  {
+    "category": "parrot",
+    "model": "RunwayGen4",
+    "src": "Dist480/parrot/RunwayGen4/RunwayGen4_006_320.mp4"
+  },
+  {
+    "category": "parrot",
+    "model": "Sora",
+    "src": "Dist480/parrot/Sora/Sora_006_320.mp4"
+  },
+  {
+    "category": "parrot",
+    "model": "Veo3",
+    "src": "Dist480/parrot/Veo3/Veo3_006_320.mp4"
+  },
+  {
+    "category": "parrot",
+    "model": "Veo3fast",
+    "src": "Dist480/parrot/Veo3fast/Veo3fast_006_320.mp4"
+  },
+  {
+    "category": "parrot",
+    "model": "ViduQ2",
+    "src": "Dist480/parrot/ViduQ2/ViduQ2_006_320.mp4"
+  },
+  {
+    "category": "tiger",
+    "model": "Kling21Master",
+    "src": "Dist480/tiger/Kling21Master/Kling21Master_005_320.mp4"
+  },
+  {
+    "category": "tiger",
+    "model": "Kling25Turbo",
+    "src": "Dist480/tiger/Kling25Turbo/Kling25Turbo_005_320.mp4"
+  },
+  {
+    "category": "tiger",
+    "model": "LumaRay3Draft",
+    "src": "Dist480/tiger/LumaRay3Draft/LumaRay3_005_320.mp4"
+  },
+  {
+    "category": "tiger",
+    "model": "Manus",
+    "src": "Dist480/tiger/Manus/Manus_005_320.mp4"
+  },
+  {
+    "category": "tiger",
+    "model": "Midjourney",
+    "src": "Dist480/tiger/Midjourney/Midjourney_005_320.mp4"
+  },
+  {
+    "category": "tiger",
+    "model": "RunwayGen4",
+    "src": "Dist480/tiger/RunwayGen4/RunwayGen4_005_320.mp4"
+  },
+  {
+    "category": "tiger",
+    "model": "Sora",
+    "src": "Dist480/tiger/Sora/Sora_005_320.mp4"
+  },
+  {
+    "category": "tiger",
+    "model": "Veo3",
+    "src": "Dist480/tiger/Veo3/Veo3_005_320.mp4"
+  },
+  {
+    "category": "tiger",
+    "model": "Veo3fast",
+    "src": "Dist480/tiger/Veo3fast/Veo3fast_005_320.mp4"
+  },
+  {
+    "category": "tiger",
+    "model": "ViduQ2",
+    "src": "Dist480/tiger/ViduQ2/ViduQ2_005_320.mp4"
+  }
+]
